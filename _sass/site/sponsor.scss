@@ -1,0 +1,42 @@
+.sponsor {
+  margin: 40px 0;
+  padding: 18px 22px;
+  border: 2px solid $link;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+
+  .sponsor-type {
+    margin: 0 0 8px;
+    color: $link;
+    font-size: 0.7em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+
+  .sponsor-title {
+    margin: 0 0 8px;
+    font-weight: bold;
+  }
+
+  .sponsor-text {
+    margin: 0;
+    font-size: 0.8em;
+  }
+
+  .sponsor-text a {
+    color: $link;
+    font-weight: bold;
+    text-decoration: underline;
+
+    &:hover {
+      color: $link-hover;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .sponsor {
+    padding: 15px;
+  }
+}

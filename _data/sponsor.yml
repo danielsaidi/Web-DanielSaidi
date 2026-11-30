@@ -1,0 +1,10 @@
+# The sponsor is shown after the abstract in each blog post.
+# Remove this file (or set a post's `sponsor: false`) to hide it.
+# The text supports Markdown, including [links](https://...).
+
+type: Sponsor
+title: Build amazing custom keyboards with KeyboardKit
+text: >-
+  The [KeyboardKit](https://keyboardkit.com) SDK makes it easy to create fully
+  customizable keyboards for iOS and Android. Want to bring your app's features to
+  more places? [Check out KeyboardKit](https://keyboardkit.com).

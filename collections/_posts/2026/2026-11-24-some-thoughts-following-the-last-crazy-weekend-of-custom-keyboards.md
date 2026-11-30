@@ -19,7 +19,7 @@ x-ai: https://x.com/macmixing/status/2124596366978822330
 
 Last weekend was a crazy one for custom keyboards, where [Raycast]({{page.raycast}}) found a way to [start dictation directly in a custom iOS keyboard]({{page.post}}), without a main app round-trip. Here are my reflections on it all.
 
-![Screenshot](https://keyboardkit.com/assets/blog/26/1120-2/dictation.jpg)
+![Screenshot]({{page.assets}}dictation.jpg)
 
 
 ## Why I'm writing about this here

@@ -1,0 +1,12 @@
+{%- assign sponsor = include.sponsor | default: site.data.sponsor -%}
+{%- if sponsor and sponsor.title -%}
+<aside class="sponsor">
+  {%- if sponsor.type %}
+  <div class="sponsor-type">{{ sponsor.type | escape }}</div>
+  {%- endif %}
+  <h5 class="sponsor-title">{{ sponsor.title | escape }}</h5>
+  <p class="sponsor-text">
+    {{ sponsor.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+  </p>
+</aside>
+{%- endif -%}

@@ -17,7 +17,14 @@ layout: default
   {% include kankoda/tags/date-title item=page links=0 %}
 
   <div class="e-content" itemprop="articleBody">
-    {{ content }}
+    {%- if site.data.sponsor and page.sponsor != false and content contains '</p>' -%}
+      {%- assign abstract = content | split: '</p>' | first | append: '</p>' -%}
+      {{ abstract }}
+      {% include site/sponsor.html %}
+      {{ content | remove_first: abstract }}
+    {%- else -%}
+      {{ content }}
+    {%- endif -%}
   </div>
 
   <h2>Discussions & More</h2>
