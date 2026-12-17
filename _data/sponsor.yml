@@ -2,7 +2,18 @@
 # Remove this file (or set a post's `sponsor: false`) to hide it.
 # The text supports Markdown, including [links](https://...).
 
-type: Sponsor
+type: SDK
+title: Langlot - on-device word prediction and autocorrection
+text: >-
+  The [Langlot SDK](https://kankoda.com/langlot) is a word prediction and 
+  autocorrection engine for all major Apple platforms, as well as for Android.
+  It's fast, memory-conservative, and fully on-device. It's free to 
+  start using, with a cheap early bird plan that unlocks all features.
+  [Check out Langlot](https://kankoda.com/langlot).
+
+---
+
+type: SDK
 title: Build amazing custom keyboards with KeyboardKit
 text: >-
   The [KeyboardKit](https://keyboardkit.com) SDK makes it easy to create fully
